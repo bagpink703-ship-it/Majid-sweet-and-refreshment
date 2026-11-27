@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-royal-purple: #4B1E78;
+  --color-royal-deep: #26113D;
+  --color-royal-dark: #361259;
+  --color-bright-yellow: #FFD60A;
+  --color-cream-white: #FFF8E7;
+  --color-cream-card: #FFFDF7;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFF8E7;
+    color: #26113D;
+    scroll-padding-top: 4.5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #4B1E78;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle traditional Pakistani geometric jali lattice pattern for cream surfaces */
+.bg-pakistani-jali-cream {
+  background-color: #FFF8E7;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%234B1E78' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M32 0L64 32L32 64L0 32Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3Cpath d='M32 14L50 32L32 50L14 32Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Subtle traditional Pakistani geometric jali lattice pattern for royal purple surfaces */
+.bg-pakistani-jali-purple {
+  background-color: #4B1E78;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23FFD60A' stroke-opacity='0.07' stroke-width='1'%3E%3Cpath d='M32 0L64 32L32 64L0 32Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3Cpath d='M32 14L50 32L32 50L14 32Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

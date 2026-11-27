@@ -1,0 +1,6 @@
+{
+  "name": "Majid Sweets",
+  "description": "Traditional Pakistani sweet shop offering handcrafted Revari, Gajak, and Karachi Sohan Halwa. Order fresh sweets directly by phone or WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
